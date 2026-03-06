@@ -51,7 +51,7 @@ O AgendaCerta foi desenvolvido para centralizar a rotina de agendamentos em uma 
 ### Backend
 - .NET / ASP.NET Core Web API
 - Entity Framework Core
-- SQLite ou PostgreSQL
+- PostgreSQL
 - Swagger
 
 ### Frontend
@@ -80,7 +80,7 @@ O projeto foi dividido em duas aplicações:
 
 Este projeto foi desenvolvido com fins de estudo e portfólio, com o objetivo de praticar desenvolvimento fullstack utilizando .NET e React em um problema de negócio real.
 
-Além do CRUD básico, a proposta é demonstrar:
+A proposta é demonstrar:
 
 - construção de API REST
 - integração frontend e backend
